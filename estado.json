@@ -1,1 +1,17 @@
-﻿{"servicio":"NINA RED","estado":"PRUEBA OK"}
+{
+  "actualizado": "2026-12-02T11:39:56",
+  "red": {
+    "Dispositivo": "Estado",
+    "ROUTER": "ONLINE",
+    "CAMARA": "ONLINE",
+    "VICTRON": "ONLINE",
+    "CAMARA RTSP": "ONLINE"
+  },
+  "plc": {
+    "PLC": "Estado",
+    "SALON": "RESPONDE",
+    "CAMARA": "RESPONDE",
+    "DORMITORIO": "RESPONDE",
+    "GARAJE": "RESPONDE"
+  }
+}
