@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T17:25:24",
+  "actualizado": "2026-12-02T18:38:23",
   "red": {
     "ROUTER": "ONLINE",
     "CAMARA": "ONLINE",
@@ -8,7 +8,7 @@
   },
   "plc": {
     "SALON": "RESPONDE",
-    "CAMARA": "RESPONDE",
+    "CAMARA": "SIN_RESPUESTA",
     "DORMITORIO": "SIN_RESPUESTA",
     "GARAJE": "RESPONDE"
   }
