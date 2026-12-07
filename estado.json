@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-07T10:28:23",
+  "actualizado": "2026-12-07T10:29:25",
   "red": {
-    "ROUTER": "OFFLINE",
+    "ROUTER": "ONLINE",
     "CAMARA": "OFFLINE",
-    "VICTRON": "OFFLINE",
+    "VICTRON": "ONLINE",
     "CAMARA RTSP": "OFFLINE"
   },
   "plc": {
